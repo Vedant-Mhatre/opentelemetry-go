@@ -148,10 +148,6 @@ func (m ClientCallDuration) Record(
 	systemName SystemNameAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Float64Histogram.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -324,10 +320,6 @@ func (m ClientRequestSize) Record(
 	systemName SystemNameAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Histogram.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -499,10 +491,6 @@ func (m ClientResponseSize) Record(
 	systemName SystemNameAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Histogram.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -675,10 +663,6 @@ func (m ServerCallDuration) Record(
 	systemName SystemNameAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Float64Histogram.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -851,10 +835,6 @@ func (m ServerRequestSize) Record(
 	systemName SystemNameAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Histogram.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -1026,10 +1006,6 @@ func (m ServerResponseSize) Record(
 	systemName SystemNameAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Histogram.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {

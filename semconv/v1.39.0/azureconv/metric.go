@@ -243,10 +243,6 @@ func (m CosmosDBClientOperationRequestCharge) Record(
 	dbOperationName string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Histogram.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {

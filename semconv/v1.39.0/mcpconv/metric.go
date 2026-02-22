@@ -223,10 +223,6 @@ func (m ClientOperationDuration) Record(
 	methodName MethodNameAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Float64Histogram.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -591,10 +587,6 @@ func (m ServerOperationDuration) Record(
 	methodName MethodNameAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Float64Histogram.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {

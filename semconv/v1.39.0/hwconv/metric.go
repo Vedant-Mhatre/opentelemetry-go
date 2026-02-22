@@ -255,10 +255,6 @@ func (m BatteryCharge) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -408,10 +404,6 @@ func (m BatteryChargeLimit) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -574,10 +566,6 @@ func (m BatteryTimeLeft) Record(
 	state StateAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Float64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -733,10 +721,6 @@ func (m CPUSpeed) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -870,10 +854,6 @@ func (m CPUSpeedLimit) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -1016,10 +996,6 @@ func (m Energy) Add(
 	hwType TypeAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Counter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -1144,10 +1120,6 @@ func (m Errors) Add(
 	hwType TypeAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Counter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -1282,10 +1254,6 @@ func (m FanSpeed) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -1412,10 +1380,6 @@ func (m FanSpeedLimit) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -1548,10 +1512,6 @@ func (m FanSpeedRatio) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -1681,10 +1641,6 @@ func (m GpuIO) Add(
 	networkIoDirection NetworkIODirectionAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Counter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -1840,10 +1796,6 @@ func (m GpuMemoryLimit) Add(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -1997,10 +1949,6 @@ func (m GpuMemoryUsage) Add(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -2155,10 +2103,6 @@ func (m GpuMemoryUtilization) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -2313,10 +2257,6 @@ func (m GpuUtilization) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -2477,10 +2417,6 @@ func (m HostAmbientTemperature) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -2606,10 +2542,6 @@ func (m HostEnergy) Add(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Counter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -2736,10 +2668,6 @@ func (m HostHeatingMargin) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -2865,10 +2793,6 @@ func (m HostPower) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -2994,10 +2918,6 @@ func (m LogicalDiskLimit) Add(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -3128,10 +3048,6 @@ func (m LogicalDiskUsage) Add(
 	logicalDiskState LogicalDiskStateAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -3263,10 +3179,6 @@ func (m LogicalDiskUtilization) Record(
 	logicalDiskState LogicalDiskStateAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -3395,10 +3307,6 @@ func (m MemorySize) Add(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -3545,10 +3453,6 @@ func (m NetworkBandwidthLimit) Add(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -3704,10 +3608,6 @@ func (m NetworkBandwidthUtilization) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -3865,10 +3765,6 @@ func (m NetworkIO) Add(
 	networkIoDirection NetworkIODirectionAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Counter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -4027,10 +3923,6 @@ func (m NetworkPackets) Add(
 	networkIoDirection NetworkIODirectionAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Counter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -4186,10 +4078,6 @@ func (m NetworkUp) Add(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -4348,10 +4236,6 @@ func (m PhysicalDiskEnduranceUtilization) Record(
 	physicalDiskState PhysicalDiskStateAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -4507,10 +4391,6 @@ func (m PhysicalDiskSize) Add(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -4668,10 +4548,6 @@ func (m PhysicalDiskSmart) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -4841,10 +4717,6 @@ func (m Power) Record(
 	hwType TypeAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -4968,10 +4840,6 @@ func (m PowerSupplyLimit) Add(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -5118,10 +4986,6 @@ func (m PowerSupplyUsage) Add(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -5263,10 +5127,6 @@ func (m PowerSupplyUtilization) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -5421,10 +5281,6 @@ func (m Status) Add(
 	hwType TypeAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -5555,10 +5411,6 @@ func (m TapeDriveOperations) Add(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Counter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -5706,10 +5558,6 @@ func (m Temperature) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -5836,10 +5684,6 @@ func (m TemperatureLimit) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -5972,10 +5816,6 @@ func (m Voltage) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -6102,10 +5942,6 @@ func (m VoltageLimit) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -6238,10 +6074,6 @@ func (m VoltageNominal) Record(
 	id string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {

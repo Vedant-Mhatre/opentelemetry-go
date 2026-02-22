@@ -223,10 +223,6 @@ func (m ChangeCount) Add(
 	repositoryUrlFull string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -368,10 +364,6 @@ func (m ChangeDuration) Record(
 	repositoryUrlFull string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Float64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -511,10 +503,6 @@ func (m ChangeTimeToApproval) Record(
 	repositoryUrlFull string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Float64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -682,10 +670,6 @@ func (m ChangeTimeToMerge) Record(
 	repositoryUrlFull string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Float64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -847,10 +831,6 @@ func (m ContributorCount) Record(
 	repositoryUrlFull string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -986,10 +966,6 @@ func (m RefCount) Add(
 	repositoryUrlFull string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -1152,10 +1128,6 @@ func (m RefLinesDelta) Record(
 	repositoryUrlFull string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -1334,10 +1306,6 @@ func (m RefRevisionsDelta) Record(
 	revisionDeltaDirection RevisionDeltaDirectionAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {
@@ -1497,10 +1465,6 @@ func (m RefTime) Record(
 	repositoryUrlFull string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Float64Gauge.Record(ctx, val)
-		return
-	}
 
 	o := recOptPool.Get().(*[]metric.RecordOption)
 	defer func() {

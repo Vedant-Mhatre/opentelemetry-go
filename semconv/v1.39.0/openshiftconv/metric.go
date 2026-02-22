@@ -977,10 +977,6 @@ func (m ClusterquotaHugepageCountRequestHard) Add(
 	k8sHugepageSize string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -1103,10 +1099,6 @@ func (m ClusterquotaHugepageCountRequestUsed) Add(
 	k8sHugepageSize string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -1670,10 +1662,6 @@ func (m ClusterquotaObjectCountHard) Add(
 	k8sResourcequotaResourceName string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -1797,10 +1785,6 @@ func (m ClusterquotaObjectCountUsed) Add(
 	k8sResourcequotaResourceName string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {

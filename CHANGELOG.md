@@ -15,6 +15,10 @@ The next release will require at least [Go 1.25].
 
 - Support testing of [Go 1.26]. (#7902)
 
+### Fixed
+
+- Ensure required semantic convention attributes are recorded even when no extra attributes are passed to generated `Add`/`Record` metric helper methods in `go.opentelemetry.io/otel/semconv/v1.39.0`. (#7938)
+
 <!-- Released section -->
 <!-- Don't change this section unless doing release -->
 

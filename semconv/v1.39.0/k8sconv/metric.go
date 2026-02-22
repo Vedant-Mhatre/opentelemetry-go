@@ -1331,10 +1331,6 @@ func (m ContainerStatusReason) Add(
 	containerStatusReason ContainerStatusReasonAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -1450,10 +1446,6 @@ func (m ContainerStatusState) Add(
 	containerStatusState ContainerStatusStateAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -3820,10 +3812,6 @@ func (m NamespacePhase) Add(
 	namespacePhase NamespacePhaseAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -3936,10 +3924,6 @@ func (m NodeConditionStatus) Add(
 	nodeConditionType NodeConditionTypeAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -7138,10 +7122,6 @@ func (m PodStatusPhase) Add(
 	podStatusPhase PodStatusPhaseAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -7257,10 +7237,6 @@ func (m PodStatusReason) Add(
 	podStatusReason PodStatusReasonAttr,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -7479,10 +7455,6 @@ func (m PodVolumeAvailable) Add(
 	volumeName string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -7611,10 +7583,6 @@ func (m PodVolumeCapacity) Add(
 	volumeName string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -7743,10 +7711,6 @@ func (m PodVolumeInodeCount) Add(
 	volumeName string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -7875,10 +7839,6 @@ func (m PodVolumeInodeFree) Add(
 	volumeName string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -8010,10 +7970,6 @@ func (m PodVolumeInodeUsed) Add(
 	volumeName string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -8147,10 +8103,6 @@ func (m PodVolumeUsage) Add(
 	volumeName string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -9537,10 +9489,6 @@ func (m ResourceQuotaHugepageCountRequestHard) Add(
 	hugepageSize string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -9659,10 +9607,6 @@ func (m ResourceQuotaHugepageCountRequestUsed) Add(
 	hugepageSize string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -10201,10 +10145,6 @@ func (m ResourceQuotaObjectCountHard) Add(
 	resourcequotaResourceName string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
@@ -10323,10 +10263,6 @@ func (m ResourceQuotaObjectCountUsed) Add(
 	resourcequotaResourceName string,
 	attrs ...attribute.KeyValue,
 ) {
-	if len(attrs) == 0 {
-		m.Int64UpDownCounter.Add(ctx, incr)
-		return
-	}
 
 	o := addOptPool.Get().(*[]metric.AddOption)
 	defer func() {
